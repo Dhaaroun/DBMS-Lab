@@ -6,43 +6,6 @@ SQL> CREATE TABLE students (
   6      gpa        NUMBER(3, 2),
   7      enroll_date DATE DEFAULT SYSDATE
   8  );
-CREATE TABLE students (
-             *
-ERROR at line 1:
-ORA-00955: name is already used by an existing object 
-
-
-SQL> drop table students;
-drop table students
-           *
-ERROR at line 1:
-ORA-02449: unique/primary keys in table referenced by foreign keys 
-
-
-SQL> drop table enrollments;
-
-Table dropped.
-
-SQL> drop table course;
-
-Table dropped.
-
-SQL> drop table courses;
-
-Table dropped.
-
-SQL> drop table students;
-
-Table dropped.
-
-SQL> CREATE TABLE students (
-  2      student_id NUMBER(5) PRIMARY KEY,
-  3      first_name VARCHAR2(30) NOT NULL,
-  4      last_name  VARCHAR2(30),
-  5      email      VARCHAR2(50) UNIQUE,
-  6      gpa        NUMBER(3, 2),
-  7      enroll_date DATE DEFAULT SYSDATE
-  8  );
 
 Table created.
 
@@ -99,9 +62,7 @@ SQL> -- Select all columns
 SQL> SELECT * FROM students;
 
 STUDENT_ID FIRST_NAME                     LAST_NAME                             
----------- ------------------------------ ------------------------------        
-EMAIL                                                     GPA ENROLL_DA         
--------------------------------------------------- ---------- ---------         
+---------- ------------------------------ ------------------------------        EMAIL                                                     GPA ENROLL_-------------------------------------------------- ---------- ---------         
 DEPARTMENT                                                                      
 ----------------------------------------                                        
        101 Alex                           Rider                                 
